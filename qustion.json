@@ -1,0 +1,162 @@
+[
+  {
+    "title": "She ____ to school every day.",
+    "answer1": "go",
+    "answer2": "goes",
+    "answer3": "going",
+    "answer4": "gone",
+    "correctAnswer": "goes"
+  },
+  {
+    "title": "Choose the correct plural of 'child'.",
+    "answer1": "childs",
+    "answer2": "childes",
+    "answer3": "children",
+    "answer4": "childrens",
+    "correctAnswer": "children"
+  },
+  {
+    "title": "I ____ a book right now.",
+    "answer1": "read",
+    "answer2": "am reading",
+    "answer3": "reads",
+    "answer4": "readed",
+    "correctAnswer": "am reading"
+  },
+  {
+    "title": "This is ____ apple.",
+    "answer1": "a",
+    "answer2": "an",
+    "answer3": "the",
+    "answer4": "no article",
+    "correctAnswer": "an"
+  },
+  {
+    "title": "They ____ finished their homework yet.",
+    "answer1": "haven't",
+    "answer2": "isn't",
+    "answer3": "don't",
+    "answer4": "wasn't",
+    "correctAnswer": "haven't"
+  },
+  {
+    "title": "What is the opposite of 'expensive'?",
+    "answer1": "costly",
+    "answer2": "cheap",
+    "answer3": "rich",
+    "answer4": "large",
+    "correctAnswer": "cheap"
+  },
+  {
+    "title": "If I ____ you, I would apologize.",
+    "answer1": "am",
+    "answer2": "was",
+    "answer3": "were",
+    "answer4": "be",
+    "correctAnswer": "were"
+  },
+  {
+    "title": "She has been working here ____ 2019.",
+    "answer1": "for",
+    "answer2": "since",
+    "answer3": "during",
+    "answer4": "at",
+    "correctAnswer": "since"
+  },
+  {
+    "title": "Choose the correct sentence.",
+    "answer1": "He don't like coffee.",
+    "answer2": "He doesn't likes coffee.",
+    "answer3": "He doesn't like coffee.",
+    "answer4": "He not like coffee.",
+    "correctAnswer": "He doesn't like coffee."
+  },
+  {
+    "title": "By the time we arrived, the movie ____ already started.",
+    "answer1": "has",
+    "answer2": "had",
+    "answer3": "was",
+    "answer4": "is",
+    "correctAnswer": "had"
+  },
+  {
+    "title": "The report was written ____ the manager.",
+    "answer1": "by",
+    "answer2": "from",
+    "answer3": "with",
+    "answer4": "at",
+    "correctAnswer": "by"
+  },
+  {
+    "title": "Choose the word closest in meaning to 'huge'.",
+    "answer1": "tiny",
+    "answer2": "enormous",
+    "answer3": "narrow",
+    "answer4": "quiet",
+    "correctAnswer": "enormous"
+  },
+  {
+    "title": "I wish I ____ more time to travel.",
+    "answer1": "have",
+    "answer2": "had",
+    "answer3": "has",
+    "answer4": "having",
+    "correctAnswer": "had"
+  },
+  {
+    "title": "Hardly ____ the meeting started when the power went out.",
+    "answer1": "had",
+    "answer2": "has",
+    "answer3": "did",
+    "answer4": "was",
+    "correctAnswer": "had"
+  },
+  {
+    "title": "She is the person ____ helped me yesterday.",
+    "answer1": "who",
+    "answer2": "which",
+    "answer3": "whom",
+    "answer4": "whose",
+    "correctAnswer": "who"
+  },
+  {
+    "title": "Choose the correct meaning of 'reluctant'.",
+    "answer1": "eager",
+    "answer2": "unwilling",
+    "answer3": "certain",
+    "answer4": "generous",
+    "correctAnswer": "unwilling"
+  },
+  {
+    "title": "Not only ____ late, but he also forgot the documents.",
+    "answer1": "he was",
+    "answer2": "was he",
+    "answer3": "he is",
+    "answer4": "is he",
+    "correctAnswer": "was he"
+  },
+  {
+    "title": "The company's profits have ____ significantly this year.",
+    "answer1": "raised",
+    "answer2": "risen",
+    "answer3": "rose",
+    "answer4": "rising",
+    "correctAnswer": "risen"
+  },
+  {
+    "title": "Choose the sentence with correct punctuation.",
+    "answer1": "Its a great idea.",
+    "answer2": "It's a great idea.",
+    "answer3": "Its' a great idea.",
+    "answer4": "Its a great idea,",
+    "correctAnswer": "It's a great idea."
+  },
+  {
+    "title": "Had I known about the traffic, I ____ earlier.",
+    "answer1": "would leave",
+    "answer2": "will leave",
+    "answer3": "would have left",
+    "answer4": "had left",
+    "correctAnswer": "would have left"
+  }
+]
